@@ -1,3 +1,4 @@
+
 # Blank Five PDF Tools — Admin Guide
 
 Complete guide for installation, deployment, maintenance, and customization.
@@ -14,7 +15,6 @@ Complete guide for installation, deployment, maintenance, and customization.
 6. [SEO Customization](#6-seo-customization)
 7. [Performance Optimization](#7-performance-optimization)
 8. [Troubleshooting](#8-troubleshooting)
-9. [Maintenance Checklist](#9-maintenance-checklist)
 
 ---
 
@@ -318,24 +318,3 @@ The `.htaccess` SPA rewrite rule isn't working. Ensure:
 - Check for mixed content issues (HTTP fonts on HTTPS site)
 
 ---
-
-## 9. Maintenance Checklist
-
-### Monthly
-- [ ] Check for npm dependency updates: `npm outdated`
-- [ ] Run `npm update` for patch/minor versions
-- [ ] Test all 7 tools with sample files
-- [ ] Check Hostinger disk space usage
-
-### Quarterly
-- [ ] Review and update SEO meta tags
-- [ ] Check Google Search Console for crawl errors
-- [ ] Update structured data if tools change
-- [ ] Review browser compatibility (test on latest Chrome, Firefox, Safari, Edge)
-
-### When Adding Features
-- [ ] Follow the "Adding a New Tool" guide above
-- [ ] Update the sitemap
-- [ ] Test mobile responsiveness
-- [ ] Run Lighthouse audit (aim for 90+ on all scores)
-- [ ] Deploy and verify on staging before production
