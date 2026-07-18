@@ -19,10 +19,10 @@ export default function Footer() {
           <div className="md:col-span-5">
             <Link to="/" className="flex items-center gap-2.5 mb-5">
               <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect width="48" height="48" rx="10" fill="#121212"/>
-                <path d="M14 8h12l8 8v24a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z" fill="#1a1a1a" stroke="#333" strokeWidth="1"/>
+                <rect width="48" height="48" rx="10" fill="#121212" />
+                <path d="M14 8h12l8 8v24a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z" fill="#1a1a1a" stroke="#333" strokeWidth="1" />
                 <text x="17" y="32" fontFamily="sans-serif" fontWeight="700" fontSize="14" fill="#ff4d00">B5</text>
-                <circle cx="38" cy="10" r="3" fill="#ccff00"/>
+                <circle cx="38" cy="10" r="3" fill="#ccff00" />
               </svg>
               <div className="flex flex-col">
                 <span className="font-display text-base leading-tight text-white">
@@ -65,7 +65,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               <li>
                 <a
-                  href="https://blankfive.com"
+                  href="https://blankfive-e3c1.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-neutral-300 hover:text-brand transition-colors text-sm"
@@ -75,7 +75,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://blankfive.com/#contact"
+                  href="https://blankfive-e3c1.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-neutral-300 hover:text-brand transition-colors text-sm"
@@ -85,7 +85,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://blankfive.com/#services"
+                  href="https://blankfive-e3c1.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-neutral-300 hover:text-brand transition-colors text-sm"
